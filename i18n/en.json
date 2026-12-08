@@ -1,0 +1,13 @@
+{
+  "tooltip.on": "Key sounds: %1",
+  "tooltip.off": "Key sounds off",
+  "title": "Key Sounds",
+  "enabled": "Play sounds",
+  "release": "Key release sounds",
+  "volume": "Volume",
+  "volume.percent": "%1%",
+  "group.switch": "Keyswitches",
+  "group.osu": "osu! hitsounds",
+  "denied": "Can't read the keyboards. Add yourself to the input group, then log in again:\nsudo usermod -aG input $USER",
+  "unavailable": "The Key Sounds service is not running. Enable the plugin: omarchy plugin enable lu.keysounds"
+}
