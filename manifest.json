@@ -4,6 +4,7 @@
   "name": "Key Sounds",
   "version": "1.0.0",
   "author": "lu",
+  "license": "MIT",
   "description": "Keyswitch and osu! hitsounds on every key pulse",
   "kinds": ["service", "bar-widget"],
   "keepLoaded": true,

@@ -34,3 +34,7 @@ omarchy-shell lu.keysounds toggle
 - osu! Bubble: sample supplied by the user from an osu! skin; source and licence unknown, personal use only.
 
 All samples were converted to WAV with leading silence trimmed. Each pack is levelled to the same loudness (loudest 100 ms, K-weighted, about -33 dB) with peaks at or below -9 dBFS, and given a 1 ms fade-in and a 3 ms fade-out where a sample started or stopped mid-wave. The osu! Bubble sample was clipped; its flattened peaks were rebuilt by cubic-spline interpolation before levelling. Every sound has at least three variants so repeated keys do not sound identical: single-sample osu! packs and the single keyswitch release sample are also carried pitched about 4.5% down and up.
+
+## License
+
+The code is MIT licensed, see [LICENSE](LICENSE). The samples in `sounds/` are not covered by it: they keep the licences listed under Sound credits.
