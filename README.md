@@ -2,6 +2,8 @@
 
 An Omarchy shell plugin that plays a keyswitch sample or an osu! hitsound on every key pulse.
 
+![Key Sounds settings popup](preview.png)
+
 - 13 keyswitch packs (press and release samples) and 8 osu! packs.
 - Bar button: left click opens the settings, right click turns the sounds on or off.
 - Settings are kept in `~/.config/omarchy/lu.keysounds.json`.
